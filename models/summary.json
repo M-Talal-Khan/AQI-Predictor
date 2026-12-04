@@ -8,23 +8,23 @@
   },
   "48h": {
     "best_model": "tensorflow_mlp",
-    "rmse": 30.303489056754824,
-    "mae": 22.968826999064955,
-    "r2": 0.6748342975569959,
-    "rmse_lift_vs_best_baseline_pct": 22.3
+    "rmse": 27.81291822485847,
+    "mae": 20.95389242401405,
+    "r2": 0.7260870410802605,
+    "rmse_lift_vs_best_baseline_pct": 28.7
   },
   "72h": {
     "best_model": "tensorflow_mlp",
-    "rmse": 29.50547049428842,
-    "mae": 22.021882152701846,
-    "r2": 0.6922892675369559,
-    "rmse_lift_vs_best_baseline_pct": 29.4
+    "rmse": 28.887205257454255,
+    "mae": 21.79822077267179,
+    "r2": 0.7050498576895814,
+    "rmse_lift_vs_best_baseline_pct": 30.9
   },
   "_overall": {
-    "mean_r2": 0.7316488448210071,
-    "weakest_r2": 0.6748342975569959,
+    "mean_r2": 0.7529866227129705,
+    "weakest_r2": 0.7050498576895814,
     "target_mean_r2": 0.7,
     "target_weakest_r2": 0.6,
-    "trained_at": "2026-12-03T01:44:38"
+    "trained_at": "2026-12-04T04:02:47"
   }
 }
