@@ -1,30 +1,30 @@
 {
   "24h": {
-    "best_model": "xgboost",
-    "rmse": 22.0435229681156,
-    "mae": 15.981034784509031,
-    "r2": 0.8278229693690696,
-    "rmse_lift_vs_best_baseline_pct": 29.6
+    "best_model": "tensorflow_mlp",
+    "rmse": 21.934578082946103,
+    "mae": 15.772888855646121,
+    "r2": 0.8295206520717693,
+    "rmse_lift_vs_best_baseline_pct": 30.0
   },
   "48h": {
     "best_model": "tensorflow_mlp",
-    "rmse": 27.84784274637319,
-    "mae": 20.734816392075814,
-    "r2": 0.7253987073275523,
-    "rmse_lift_vs_best_baseline_pct": 28.6
+    "rmse": 28.061045705708477,
+    "mae": 21.28455677010035,
+    "r2": 0.7211779192404373,
+    "rmse_lift_vs_best_baseline_pct": 28.0
   },
   "72h": {
     "best_model": "tensorflow_mlp",
-    "rmse": 29.31012973089514,
-    "mae": 22.26476379982692,
-    "r2": 0.6963501738430233,
-    "rmse_lift_vs_best_baseline_pct": 29.9
+    "rmse": 28.396615095341804,
+    "mae": 21.476522235392,
+    "r2": 0.7149830390404885,
+    "rmse_lift_vs_best_baseline_pct": 32.1
   },
   "_overall": {
-    "mean_r2": 0.7498572835132151,
-    "weakest_r2": 0.6963501738430233,
+    "mean_r2": 0.7552272034508984,
+    "weakest_r2": 0.7149830390404885,
     "target_mean_r2": 0.7,
     "target_weakest_r2": 0.6,
-    "trained_at": "2026-12-30T10:27:21"
+    "trained_at": "2026-12-31T10:20:20"
   }
 }
